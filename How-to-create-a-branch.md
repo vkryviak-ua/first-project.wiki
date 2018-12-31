@@ -1,0 +1,1 @@
+open WebStorm -> FirstProject (right click) -> Git -> Repository -> Branches -> New branches -> congratulation :)
