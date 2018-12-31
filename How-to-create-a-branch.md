@@ -1,1 +1,1 @@
-open WebStorm -> FirstProject (right click) -> Git -> Repository -> Branches -> New branches -> congratulation :)
+open WebStorm -> FirstProject (right click) -> Git -> Repository -> Branches -> New branches -> Create new name for your branch(for example "Task-A1") -> congratulation :)
