@@ -1,0 +1,2 @@
+open WebStorm -> FirstProject (right click) -> Git -> Repository -> Stash Changes (describe your changes)
+If you won open your changes in new Branch: FirstProject (right click) -> Git -> Repository -> UnStash Changes
