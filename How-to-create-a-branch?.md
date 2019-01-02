@@ -1,1 +1,1 @@
-open WebStorm -> FirstProject (right click) -> Git -> Repository -> Branches -> New branches -> Create new name for your branch(for example "Task-A1") -> congratulation :)
+open WebStorm -> FirstProject (right click) -> Git -> Repository -> Branches -> New branches -> Create new name for your branch(The name of task should be with a task id.For example: https://trello.com/c/**VbyrOsBz**/9-describe-our-process-in-wiki. The name is **VbyrOsBz**.) -> congratulation :)
