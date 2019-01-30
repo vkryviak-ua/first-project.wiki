@@ -1,0 +1,2 @@
+When you will create new branches (not for current) before each of your commit (in each file that you want commit) you should press "ctrl + alt + l" (or choose in top menu: code -> reformat code )
+Probably you will need restart your WebStorm once after master checkout
