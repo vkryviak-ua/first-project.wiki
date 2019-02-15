@@ -1,2 +1,1 @@
-When you will create new [branches](https://github.com/vkryviak-ua/first-project/wiki/How-to-create-a-branch%3F) (not for current) before each of your [commit](https://github.com/vkryviak-ua/first-project/wiki/How-to-commit-changes%3F) (in each file that you want commit) you should press "ctrl + alt + l" (or choose in top menu: code -> reformat code )
-Probably you will need restart your WebStorm once after master checkout
+When you will create new [branches](https://github.com/vkryviak-ua/first-project/wiki/How-to-create-a-branch%3F) before each of your [commit](https://github.com/vkryviak-ua/first-project/wiki/How-to-commit-changes%3F) (in each file that you want commit) you should press "ctrl + alt + l" (or choose in top menu: code -> reformat code )
